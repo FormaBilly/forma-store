@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <defs>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.2"/>
+      <stop offset="65%" stop-color="#000000" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyMetal" x1="170" y1="220" x2="470" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5c5e64"/>
+      <stop offset="30%" stop-color="#8b8d94"/>
+      <stop offset="55%" stop-color="#484a50"/>
+      <stop offset="85%" stop-color="#6d7078"/>
+      <stop offset="100%" stop-color="#3a3b40"/>
+    </linearGradient>
+    <linearGradient id="topRim" x1="190" y1="185" x2="450" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b7bac2"/>
+      <stop offset="50%" stop-color="#80838b"/>
+      <stop offset="100%" stop-color="#505259"/>
+    </linearGradient>
+    <linearGradient id="padSurface" x1="210" y1="195" x2="430" y2="265" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2c2d31"/>
+      <stop offset="50%" stop-color="#1e1f22"/>
+      <stop offset="100%" stop-color="#34353a"/>
+    </linearGradient>
+    <linearGradient id="cableGrad" x1="390" y1="300" x2="575" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4a4b50"/>
+      <stop offset="100%" stop-color="#7c7e85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Braided cable extending gracefully -->
+  <path d="M448 290 C500 315, 520 355, 588 358" stroke="url(#cableGrad)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M448 290 C500 315, 520 355, 588 358" stroke="#9ea0a8" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Soft contact shadow -->
+  <ellipse cx="316" cy="316" rx="166" ry="52" fill="url(#floorShadow)"/>
+
+  <!-- Machined cylindrical aluminum base -->
+  <path d="M174 236 L174 276 C174 307 238 332 316 332 C394 332 458 307 458 276 L458 236 Z" fill="url(#bodyMetal)"/>
+  <!-- Subtle chamfer ring -->
+  <ellipse cx="316" cy="236" rx="142" ry="51" fill="url(#topRim)"/>
+  <!-- Matte soft-touch magnetic charging top -->
+  <ellipse cx="316" cy="234" rx="124" ry="43" fill="url(#padSurface)"/>
+  <!-- Subtle magnetic alignment ring -->
+  <ellipse cx="316" cy="234" rx="74" ry="25" stroke="#575960" stroke-width="3" opacity="0.75"/>
+  <ellipse cx="316" cy="234" rx="74" ry="25" stroke="#ffffff" stroke-width="0.8" opacity="0.25"/>
+  <!-- Tiny precision LED status dot -->
+  <circle cx="316" cy="306" r="2.6" fill="#d8ffe6" opacity="0.9"/>
+</svg>
